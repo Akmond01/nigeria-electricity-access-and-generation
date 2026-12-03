@@ -27,10 +27,10 @@ For analysis, I would use multi-year trends (for example 2005–2010 versus 2018
 
 ## Data
 
-| File | Indicator codes | Source |
-|------|-----------------|--------|
-| `data/raw/access_to_electricity.xlsx` | `EG.ELC.ACCS.ZS`, `.RU.ZS`, `.UR.ZS` | World Bank SDG 7.1.1 Electrification Dataset (Global Electrification Database), via WDI |
-| `data/raw/electricity_production.xlsx` | `EG.ELC.COAL.ZS`, `.HYRO.ZS`, `.NGAS.ZS`, `.NUCL.ZS`, `.PETR.ZS`, `.RNWX.ZS` | IEA Energy Statistics, via WDI |
+| File                                   | Indicator codes                                                              | Source                                                                                  |
+| -------------------------------------- | ---------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| `data/raw/access_to_electricity.xlsx`  | `EG.ELC.ACCS.ZS`, `.RU.ZS`, `.UR.ZS`                                         | World Bank SDG 7.1.1 Electrification Dataset (Global Electrification Database), via WDI |
+| `data/raw/electricity_production.xlsx` | `EG.ELC.COAL.ZS`, `.HYRO.ZS`, `.NGAS.ZS`, `.NUCL.ZS`, `.PETR.ZS`, `.RNWX.ZS` | IEA Energy Statistics, via WDI                                                          |
 
 Both are from World Development Indicators, last updated 10 July 2025, and are licensed CC BY-4.0 (attribution required). Raw downloads are included unchanged.
 
@@ -78,7 +78,7 @@ Outputs: `outputs/data_quality_checks.csv`, `outputs/access_trends.png`, `output
 ## Author
 
 Monday Akor – energy data analyst, Replenish Energy Limited, Nigeria
-LinkedIn: TODO – paste your profile URL
+LinkedIn: www.linkedin.com/in/monday-akor-a9a98615a
 
 ## Licence
 
