@@ -1,0 +1,63 @@
+check,year,value,status,note
+access: completeness,2024.0,,EMPTY,No series has a value
+production: completeness,2022.0,,PARTIAL,"Missing: coal, nuclear, oil, renewables_excl_hydro"
+production: completeness,2023.0,,EMPTY,No series has a value
+production: completeness,2024.0,,EMPTY,No series has a value
+access: urban >= total >= rural,2005.0,,OK,
+access: urban >= total >= rural,2006.0,,OK,
+access: urban >= total >= rural,2007.0,,OK,
+access: urban >= total >= rural,2008.0,,OK,
+access: urban >= total >= rural,2009.0,,OK,
+access: urban >= total >= rural,2010.0,,OK,
+access: urban >= total >= rural,2011.0,,OK,
+access: urban >= total >= rural,2012.0,,OK,
+access: urban >= total >= rural,2013.0,,OK,
+access: urban >= total >= rural,2014.0,,OK,
+access: urban >= total >= rural,2015.0,,OK,
+access: urban >= total >= rural,2016.0,,OK,
+access: urban >= total >= rural,2017.0,,OK,
+access: urban >= total >= rural,2018.0,,OK,
+access: urban >= total >= rural,2019.0,,OK,
+access: urban >= total >= rural,2020.0,,OK,
+access: urban >= total >= rural,2021.0,,OK,
+access: urban >= total >= rural,2022.0,,OK,
+access: urban >= total >= rural,2023.0,,OK,
+access: implied urban share (%),2005.0,39.04,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2006.0,39.9,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2007.0,40.72,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2008.0,41.72,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2009.0,42.69,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2010.0,43.52,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2011.0,44.39,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2012.0,45.22,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2013.0,46.15,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2014.0,47.05,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2015.0,47.84,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2016.0,48.65,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2017.0,49.53,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2018.0,50.3,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2019.0,51.2,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2020.0,51.94,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2021.0,52.78,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2022.0,54.03,INFO,(total - rural) / (urban - rural)
+access: implied urban share (%),2023.0,54.32,INFO,(total - rural) / (urban - rural)
+access: implied urban share step range,,0.29 to 1.25 points per year,OK,"Smooth, steady rise suggests the three series are consistent with each other"
+access (total): year-on-year change,2011.0,7.9,FLAG,Change above 5.0 percentage points
+access (total): year-on-year change,2016.0,6.8,FLAG,Change above 5.0 percentage points
+access (rural): year-on-year change,2011.0,7.5,FLAG,Change above 5.0 percentage points
+access (rural): year-on-year change,2016.0,8.1,FLAG,Change above 5.0 percentage points
+access (rural): year-on-year change,2017.0,-11.4,FLAG,Change above 5.0 percentage points
+access (rural): year-on-year change,2018.0,8.4,FLAG,Change above 5.0 percentage points
+access (rural): year-on-year change,2019.0,-5.5,FLAG,Change above 5.0 percentage points
+access (rural): year-on-year change,2023.0,5.9,FLAG,Change above 5.0 percentage points
+access (urban): year-on-year change,2011.0,7.3,FLAG,Change above 5.0 percentage points
+access (urban): year-on-year change,2018.0,-5.1,FLAG,Change above 5.0 percentage points
+access (urban): year-on-year change,2021.0,5.3,FLAG,Change above 5.0 percentage points
+production: share sum,2015.0,100.05,OK,Within tolerance
+production: share sum,2016.0,100.05,OK,Within tolerance
+production: share sum,2017.0,100.08,OK,Within tolerance
+production: share sum,2018.0,100.08,OK,Within tolerance
+production: share sum,2019.0,100.12,OK,Within tolerance
+production: share sum,2020.0,100.64,FLAG,"Above 100%; the metadata explains sums below 100 (unlisted sources), not above"
+production: share sum,2021.0,103.3,FLAG,"Above 100%; the metadata explains sums below 100 (unlisted sources), not above"
+production: share sum,2022.0,99.74,INCOMPLETE,"Sum of available series only; missing: coal, nuclear, oil, renewables_excl_hydro"
